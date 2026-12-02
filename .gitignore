@@ -1,0 +1,10 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment (uv)
+.venv/
+
+# Build artifacts (wheel / sdist output)
+dist/
+*.egg-info/

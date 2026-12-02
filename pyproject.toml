@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bibfind"
+version = "0.1.0"
+description = "Registry-grounded BibTeX resolution: no field without a source"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+bibfind = "bibfind.cli:main"
+bibfind-mcp = "bibfind.mcp:main"
