@@ -1,18 +1,20 @@
-# <span style="color:blue">Human written readme in blue</span>
 
-<span style="color:blue">This is a small agent written tool in python to look up bibtex citations mostly for agent use to keep hallucinated entries and check DOIs etc.</span>
+# Human written Readme:
 
-<span style="color:blue">Usage</span>
+This is a small agent written tool in python to look up bibtex citations mostly for agent use to check hallucinated entries and check DOIs. Mostly quickly vibecoded with DeepSeek and local Qwen3.8-27.
+Usage: 
+`uv run bibfind "title/DOI"`
 
-<span style="color:blue">`uv run bibfind "title/DOI"`</span>
+It should return either a matching paper, or multiple results, if the input was ambigous.
 
-<span style="color:blue">It should return either a matching paper, or multiple results, if the input was ambigous.</span>
+Known problems:
 
-<span style="color:blue">Known problems:</span>
+- The search is terrible when finding books
+- No way to change sort order from client tool 
 
-- <span style="color:blue">The search is terrible when finding books</span>
 
-# bibfind
+# Agent written Readme
+## bibfind
 
 Registry-grounded BibTeX. Given a paper, it fetches metadata from Crossref,
 OpenAlex, DataCite (which also serves arXiv) or PubMed and renders BibTeX from
